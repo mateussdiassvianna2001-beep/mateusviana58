@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8" />
+    <title>Catálogo de Sistemas</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: #0f172a;
+            color: #e5e7eb;
+            padding: 40px;
+            margin: 0;
+        }
+
+        h1 {
+            margin-bottom: 10px;
+        }
+
+        p.intro {
+            color: #cbd5f5;
+            margin-bottom: 30px;
+            max-width: 800px;
+        }
+
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+            gap: 20px;
+            max-width: 1100px;
+        }
+
+        .card {
+            background: #1e293b;
+            border-radius: 12px;
+            padding: 20px;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+        }
+
+        .card h2 {
+            margin: 0 0 10px;
+            font-size: 20px;
+            color: #fff;
+        }
+
+        .card p {
+            font-size: 14px;
+            line-height: 1.5;
+            color: #d1d5db;
+            margin-bottom: 16px;
+        }
+
+        .card a {
+            text-decoration: none;
+            background: #2563eb;
+            color: #fff;
+            padding: 10px 14px;
+            border-radius: 8px;
+            text-align: center;
+            font-weight: bold;
+        }
+
+        .card a:hover {
+            background: #1d4ed8;
+        }
+
+        footer {
+            margin-top: 50px;
+            padding-top: 20px;
+            border-top: 1px solid #334155;
+            font-size: 14px;
+            color: #cbd5f5;
+            text-align: center;
+        }
+
+        footer span {
+            font-weight: bold;
+            color: #fff;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h1>Catálogo de Sistemas</h1>
+    <p class="intro">
+        Projetos e sistemas que desenvolvo no meu tempo livre, criados para resolver
+        necessidades reais do dia a dia. Cada solução nasce de um problema específico
+        e é pensada de acordo com a necessidade de quem vai usar, podendo ser adaptada,
+        expandida ou transformada em um sistema sob medida.
+    </p>
+
+
+    <div class="grid">
+
+        <div class="card">
+            <h2>Custo x Tempo Humano</h2>
+            <p>
+                Calcula quanto tempo de trabalho uma pessoa precisa para comprar
+                um produto. O cálculo é baseado no salário, carga horária mensal
+                e valor do item desejado.
+            </p>
+            <a href="./custo-tempo-humano/">Acessar sistema</a>
+        </div>
+
+        <div class="card">
+            <h2>Frete Inteligente</h2>
+            <p>
+                Calcula o custo real de um frete a partir de dois pontos no mapa.
+                Considera distância, valor por km, pedágios, despesas adicionais
+                e ainda estima o tempo de viagem.
+            </p>
+            <a href="./frete-inteligente/">Acessar sistema</a>
+        </div>
+
+        <div class="card">
+            <h2>Gerador de QR Code</h2>
+            <p>
+                Gera QR Codes personalizados com diversas opções de configuração,
+                como cores, tamanhos e formatos, facilitando o uso em links,
+                pagamentos e materiais digitais.
+            </p>
+            <a href="./GeradorQR/">Acessar sistema</a>
+        </div>
+
+        <div class="card">
+            <h2>Consulta e Validação de Documentos</h2>
+            <p>
+                Valida documentos como CPF e CNPJ. Para CPF, informa se é válido ou não.
+                Para CNPJ, realiza a consulta completa, exibindo os dados cadastrados
+                da empresa.
+            </p>
+            <a href="./validador-docs/">Acessar sistema</a>
+        </div>
+
+    </div>
+
+    <footer>
+        Criado pela <span>Viana Tecnologia</span> — Suporte via WhatsApp:
+        <b>(63) 9 8124-5663</b><br>
+        *Envie apenas mensagens.*
+    </footer>
+
+</body>
+
+</html>

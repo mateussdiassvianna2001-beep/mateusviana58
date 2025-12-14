@@ -1,0 +1,14 @@
+{
+  "name": "validador-docs",
+  "version": "1.0.0",
+  "description": "Validador de CPF e CNPJ com módulo Node, browser e API local completa.",
+  "type": "module",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^5.2.1"
+  }
+}
